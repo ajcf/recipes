@@ -1,6 +1,6 @@
 ---
 title: Date Night Mushroom Pasta with Goat Cheese
-tags: []
+tags: [pasta]
 source: https://pinchofyum.com/date-night-mushroom-pasta-with-goat-cheese
 time: 25 min
 ---

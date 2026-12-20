@@ -1,6 +1,6 @@
 ---
 title: Air Fryer Salmon Patties
-tags: []
+tags: [seafood]
 source: https://www.skinnytaste.com/air-fryer-salmon-patties/
 time: 25 min
 ---

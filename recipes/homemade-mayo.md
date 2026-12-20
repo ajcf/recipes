@@ -1,6 +1,6 @@
 ---
 title: Homemade Mayo
-tags: [whole30]
+tags: [whole30, sauces]
 source: http://www.thedefineddish.com/homemade-mayo/
 ---
 ## Ingredients

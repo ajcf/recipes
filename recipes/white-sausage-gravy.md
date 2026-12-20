@@ -1,6 +1,6 @@
 ---
 title: White Sausage Gravy
-tags: []
+tags: [sauces, pork, breakfast, meat]
 source: http://www.foodnetwork.com/recipes/food-network-kitchens/white-sausage-gravy-recipe.html
 ---
 ## Ingredients

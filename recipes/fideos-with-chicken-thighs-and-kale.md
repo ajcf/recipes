@@ -1,6 +1,6 @@
 ---
 title: Fideos With Chicken Thighs and Kale
-tags: [to try]
+tags: [to try, pasta, chicken, meat]
 source: https://www.bonappetit.com/recipe/fideos-with-chicken-thighs-and-kale
 ---
 ## Ingredients

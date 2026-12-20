@@ -1,6 +1,6 @@
 ---
 title: Blueberry Scones
-tags: [dessert]
+tags: [dessert, breakfast]
 source: http://www.tasteofhome.com/recipes/blueberry-scones
 time: 35 min
 ---

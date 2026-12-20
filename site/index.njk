@@ -6,15 +6,16 @@ base: ""
 <div class="inner">
 <h1>Eatin’ Good Tonight</h1>
 <input type="search" id="search" aria-label="Search recipes" placeholder="Search by name or ingredient" autocomplete="off">
-<div class="tags" role="group" aria-label="Filter by tag">
+<button class="toggle" id="toggle" type="button" aria-controls="tags" aria-expanded="true" hidden>Hide tags</button>
+<div class="tags" id="tags" role="group" aria-label="Filter by tag">
 {%- for t in collection.tags %}
 <button class="tag" type="button" data-tag="{{ t.name }}" aria-pressed="false">{{ t.name }} <span>{{ t.count }}</span></button>
 {%- endfor %}
 </div>
-<p class="count" id="count" role="status">{{ collection.recipes.length }} {{ "recipe" if collection.recipes.length == 1 else "recipes" }}</p>
+<p class="count" id="count" role="status">{{ collection.shown }} {{ "recipe" if collection.shown == 1 else "recipes" }}</p>
 <ul class="list" id="list">
 {%- for r in collection.recipes %}
-<li data-tags="{{ r.tagData }}" data-search="{{ r.search }}"><a href="r/{{ r.slug }}/"><span class="name">{{ r.title }}</span><span class="meta">{{ r.tags | join(", ") }}{% if r.linkOnly %} (link only){% endif %}</span></a></li>
+<li data-tags="{{ r.tagData }}" data-search="{{ r.search }}"><a href="r/{{ r.slug }}/"><span class="name">{{ r.title }}</span><span class="meta">{{ r.tags | join(", ") }}</span></a></li>
 {%- endfor %}
 </ul>
 <p class="none" id="none" hidden>No recipes match. Remove a tag or try a different word.</p>

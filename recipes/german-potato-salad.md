@@ -1,6 +1,6 @@
 ---
 title: German Potato Salad
-tags: []
+tags: [salad, sides, pork, meat]
 source: https://www.fivehearthome.com/german-potato-salad/
 time: 50 min
 ---

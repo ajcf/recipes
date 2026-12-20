@@ -1,6 +1,6 @@
 ---
 title: Mojito
-tags: [drinks]
+tags: [drinks, latin]
 source: http://www.seriouseats.com/recipes/2011/10/mojito-rum-mint-cocktail-recipe.html
 time: 5 min
 ---

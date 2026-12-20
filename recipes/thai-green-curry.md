@@ -1,6 +1,6 @@
 ---
 title: Thai Green Curry
-tags: [meat]
+tags: [meat, asian, chicken]
 source: https://www.recipetineats.com/thai-green-curry/
 time: 35 min
 ---

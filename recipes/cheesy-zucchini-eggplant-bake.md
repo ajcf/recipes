@@ -1,6 +1,6 @@
 ---
 title: Cheesy Zucchini-Eggplant Bake
-tags: []
+tags: [vegetarian, italian]
 source: https://www.bonappetit.com/recipe/cheesy-zucchini-eggplant-bake/amp
 ---
 ## Ingredients

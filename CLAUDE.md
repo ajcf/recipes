@@ -43,11 +43,15 @@ A personal recipe site. Each recipe is a text file in `recipes/`. Pushing to
     ## Notes
     Anything else.
 
-Only `title` is required. A file with just a `source` shows as "link only".
+Only `title` is required. A file with just a
+`source` gets the tag "needs recipe" on the site by itself; don't write that tag
+in the file unless a recipe has content but is incomplete (then remove it once fixed).
+Recipes tagged `to try` are hidden on the main page until that tag is chosen; remove
+the tag once one has been cooked and liked.
 Put quotes around a title that contains a colon.
 
 ## Code
 
 `lib/` reads, checks and saves recipes. `site/` is the Eleventy site. Links must
-stay relative, so the site works under any address. Main page style: plain list,
-no dividers, italics, cooking times or photos.
+stay relative, so the site works under any address. Main page style: plain list
+in random order, no dividers, italics, cooking times or photos.

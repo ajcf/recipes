@@ -1,6 +1,6 @@
 ---
 title: Christmas Salad
-tags: []
+tags: [salad, vegetarian]
 source: https://www.dinneratthezoo.com/christmas-salad-recipe/
 time: 16 min
 ---

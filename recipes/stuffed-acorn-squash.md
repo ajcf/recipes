@@ -1,6 +1,6 @@
 ---
 title: Stuffed Acorn Squash
-tags: []
+tags: [meat]
 source: https://www.wellplated.com/sausage-stuffed-acorn-squash/
 time: 1 hr 10 min
 ---

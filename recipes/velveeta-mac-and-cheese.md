@@ -1,6 +1,6 @@
 ---
 title: Velveeta Mac and Cheese
-tags: [casseroles]
+tags: [casseroles, pasta, vegetarian]
 source: https://www.spendwithpennies.com/velveeta-mac-and-cheese/
 time: 50 min
 ---

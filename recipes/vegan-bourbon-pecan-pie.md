@@ -1,6 +1,6 @@
 ---
 title: Vegan Bourbon Pecan Pie
-tags: [dessert]
+tags: [dessert, pie, vegan]
 source: https://vanillaandbean.com/vegan-bourbon-pecan-pie/
 time: 1 hr 5 min
 ---

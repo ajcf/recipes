@@ -1,6 +1,6 @@
 ---
 title: The Best Baked Salmon
-tags: []
+tags: [seafood]
 source: https://natashaskitchen.com/baked-salmon-with-garlic-and-dijon/
 time: 20 min
 ---

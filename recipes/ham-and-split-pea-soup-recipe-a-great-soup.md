@@ -1,6 +1,6 @@
 ---
 title: Ham and Split Pea Soup Recipe — A Great Soup
-tags: [soups]
+tags: [soups, pork, meat]
 source: https://www.allrecipes.com/recipe/219170/ham-and-split-pea-soup-recipe-a-great-soup/
 time: 1 hr 45 min
 ---

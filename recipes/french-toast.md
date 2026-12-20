@@ -1,6 +1,6 @@
 ---
 title: French Toast
-tags: []
+tags: [breakfast]
 source: https://tastesbetterfromscratch.com/classic-french-toast/
 time: 15 min
 ---

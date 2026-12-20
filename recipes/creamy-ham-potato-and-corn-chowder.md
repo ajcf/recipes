@@ -1,6 +1,6 @@
 ---
 title: Creamy Ham Potato and Corn Chowder
-tags: [soups]
+tags: [soups, pork, meat]
 source: https://www.cookingclassy.com/creamy-ham-potato-corn-chowder/
 time: 55 min
 ---

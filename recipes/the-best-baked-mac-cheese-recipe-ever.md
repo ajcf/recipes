@@ -1,6 +1,6 @@
 ---
 title: The Best Baked Mac & Cheese Recipe Ever
-tags: [casseroles]
+tags: [casseroles, pasta, vegetarian]
 source: http://www.kitchentreaty.com/the-best-macaroni-cheese-ever/
 time: 1 hr
 ---

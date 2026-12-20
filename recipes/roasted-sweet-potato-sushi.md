@@ -1,6 +1,6 @@
 ---
 title: Roasted Sweet Potato Sushi
-tags: [vegan]
+tags: [vegan, asian, rice, vegetarian]
 source: https://www.connoisseurusveg.com/sweet-potato-sushi/
 time: 1 hr 5 min
 ---

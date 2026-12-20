@@ -1,6 +1,6 @@
 ---
 title: Carrot Greens Chimichurri
-tags: [casseroles]
+tags: [casseroles, sauces, vegetarian]
 source: https://www.loveandlemons.com/carrot-greens-chimichurri/
 ---
 ## Ingredients

@@ -1,6 +1,6 @@
 ---
 title: Brownie Espresso Cookies
-tags: [dessert]
+tags: [dessert, cookies]
 source: https://www.kingarthurflour.com/recipes/double-shot-mocha-chunks-recipe
 time: 18 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Easy Homemade Teriyaki Sauce
-tags: []
+tags: [asian, sauces]
 source: https://www.budgetbytes.com/easy-homemade-teriyaki-sauce-or-marinade/
 time: 10 min
 ---

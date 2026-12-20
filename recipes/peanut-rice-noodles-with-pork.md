@@ -1,6 +1,6 @@
 ---
 title: Peanut Rice Noodles with Pork
-tags: [casseroles]
+tags: [casseroles, asian, pork, noodles, meat]
 source: https://www.bonappetit.com/recipe/peanut-rice-noodles-with-pork-and-collard-greens
 ---
 ## Ingredients

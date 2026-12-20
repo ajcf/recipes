@@ -1,6 +1,6 @@
 ---
 title: New England Clam Chowder
-tags: [soups]
+tags: [soups, seafood, pork, meat]
 source: http://www.epicurious.com/recipes/food/views/new-england-clam-chowder-104185/amp
 ---
 ## Ingredients

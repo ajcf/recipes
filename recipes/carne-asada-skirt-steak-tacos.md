@@ -1,6 +1,6 @@
 ---
 title: Carne Asada Skirt Steak Tacos
-tags: [meat]
+tags: [meat, mexican, beef, grilled]
 source: https://www.vindulge.com/carne-asada-skirt-steak-tacos-recipe-and-video/
 time: 2 hr 10 min
 ---

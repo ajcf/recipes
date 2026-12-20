@@ -1,6 +1,6 @@
 ---
 title: Cauliflower Tacos with Yum Yum Sauce
-tags: []
+tags: [mexican, vegetarian]
 source: https://www.acouplecooks.com/crispy-cauliflower-tacos/
 time: 50 min
 ---

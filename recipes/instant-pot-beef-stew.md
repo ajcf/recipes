@@ -1,6 +1,6 @@
 ---
 title: Instant Pot Beef Stew
-tags: []
+tags: [beef, instant pot, soups, meat]
 source: https://thesaltymarshmallow.com/best-ever-instant-pot-beef-stew/
 time: 50 min
 ---

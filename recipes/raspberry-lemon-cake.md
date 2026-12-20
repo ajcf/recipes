@@ -1,6 +1,6 @@
 ---
 title: Raspberry Lemon Cake
-tags: [dessert]
+tags: [dessert, cake]
 source: https://www.kingarthurflour.com/recipes/raspberry-lemon-cake-recipe
 time: 1 hr 5 min
 ---

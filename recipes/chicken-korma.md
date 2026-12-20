@@ -1,6 +1,6 @@
 ---
 title: Chicken Korma
-tags: []
+tags: [indian, chicken, meat]
 source: https://www.indianhealthyrecipes.com/chicken-korma-recipe/
 time: 50 min
 ---

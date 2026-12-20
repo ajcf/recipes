@@ -1,6 +1,6 @@
 ---
 title: Rainbow Chard Bowls
-tags: []
+tags: [vegetarian]
 source: https://www.loveandlemons.com/rainbow-chard-bowls/
 time: 25 min
 ---

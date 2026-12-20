@@ -1,6 +1,6 @@
 ---
 title: Salad with Goat Cheese, Pears, Candied Pecans and Maple-Balsamic Dressing
-tags: []
+tags: [salad, vegetarian]
 source: https://twohealthykitchens.com/salad-with-goat-cheese-pears-candied-pecans-and-maple-balsamic-dressing/
 time: 10 min
 ---

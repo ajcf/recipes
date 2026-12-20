@@ -1,6 +1,6 @@
 ---
 title: Ground Beef and Broccoli Stir Fry
-tags: []
+tags: [asian, beef, meat]
 source: https://www.skinnytaste.com/ground-beef-and-broccoli-stir-fry/
 time: 13 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Best Honey Soy Chicken Thighs
-tags: []
+tags: [chicken, asian, meat]
 source: https://www.munchkintime.com/honey-soy-chicken-thighs-recipe/
 time: 50 min
 ---

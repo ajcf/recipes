@@ -1,6 +1,6 @@
 ---
 title: Healthy, Cheesy Taco Skillet
-tags: [casseroles]
+tags: [casseroles, mexican]
 source: http://www.thegarlicdiaries.com/healthy-cheesy-taco-skillet/
 time: 1 hr 5 min
 ---

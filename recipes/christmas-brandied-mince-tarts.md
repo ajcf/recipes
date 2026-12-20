@@ -1,6 +1,6 @@
 ---
 title: Christmas Brandied Mince Tarts
-tags: [to try]
+tags: [to try, pie, dessert]
 source: https://www.kingarthurflour.com/recipes/christmas-brandied-mince-tarts-recipe
 time: 1 hr 25 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Greek-American Lamb Gyros
-tags: [meat]
+tags: [meat, mediterranean, lamb]
 source: http://www.seriouseats.com/recipes/2010/06/greek-american-lamb-gyros-recipe.html
 time: 2 hr 10 min
 ---

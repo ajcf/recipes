@@ -1,6 +1,6 @@
 ---
 title: Puerto Rican Rice and Beans (Habichuelas Guisadas)
-tags: [casseroles]
+tags: [casseroles, latin, rice, pork, sides, meat]
 source: https://www.kitchengidget.com/2013/12/02/puerto-rican-rice-beans/
 time: 40 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Crispy Roasted Broccoli With Tahini Sauce
-tags: [casseroles]
+tags: [casseroles, sides, vegetarian, mediterranean]
 source: https://www.bonappetit.com/recipe/crispy-roasted-broccoli-with-tahini-sauce
 ---
 ## Ingredients

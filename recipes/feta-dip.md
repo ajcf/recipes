@@ -1,6 +1,6 @@
 ---
 title: Feta Dip
-tags: [to try]
+tags: [to try, appetizers, vegetarian, mediterranean]
 source: https://www.thekitchn.com/recipe-whipped-feta-dip-recipes-from-the-kitchn-200961
 ---
 ## Ingredients

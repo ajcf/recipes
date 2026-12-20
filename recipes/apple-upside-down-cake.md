@@ -1,6 +1,6 @@
 ---
 title: Apple Upside-Down Cake
-tags: [to try]
+tags: [to try, cake, dessert]
 source: https://www.kingarthurbaking.com/recipes/apple-upside-down-cake-recipe
 time: 1 hr 25 min
 ---

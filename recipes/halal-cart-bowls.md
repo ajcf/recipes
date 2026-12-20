@@ -1,6 +1,6 @@
 ---
 title: Halal Cart Bowls
-tags: [meat]
+tags: [meat, mediterranean, chicken, rice]
 source: https://moribyan.com/recipe-view/halal-cart-chicken-and-rice/
 ---
 ## Ingredients

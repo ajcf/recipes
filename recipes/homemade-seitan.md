@@ -1,6 +1,6 @@
 ---
 title: Homemade Seitan
-tags: [to try]
+tags: [to try, vegetarian]
 source: https://www.connoisseurusveg.com/how-to-make-seitan/
 time: 1 hr 15 min
 ---

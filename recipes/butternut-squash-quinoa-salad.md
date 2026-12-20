@@ -1,6 +1,6 @@
 ---
 title: Butternut Squash Quinoa Salad
-tags: [to try]
+tags: [to try, salad, vegetarian]
 source: https://flavorthemoments.com/butternut-squash-quinoa-salad/
 time: 45 min
 ---

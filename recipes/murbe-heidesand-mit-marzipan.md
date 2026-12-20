@@ -1,6 +1,6 @@
 ---
 title: Mürbe Heidesand mit Marzipan
-tags: []
+tags: [cookies, dessert]
 source: https://www.einfachmalene.de/marzipan-heidesand-platzchen/
 ---
 ## Ingredients

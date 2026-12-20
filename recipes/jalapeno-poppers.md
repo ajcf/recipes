@@ -1,5 +1,5 @@
 ---
 title: Jalapeño Poppers
-tags: []
+tags: [appetizers, mexican]
 source: https://www.thespruceeats.com/jalapeno-poppers-478725
 ---

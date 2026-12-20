@@ -1,6 +1,6 @@
 ---
 title: Prue Leith’s Vegan Tropical Pavlova
-tags: [vegan]
+tags: [vegan, dessert]
 source: https://thegreatbritishbakeoff.co.uk/recipes/all/prue-leith-vegan-tropical-pavlova/
 ---
 ## Ingredients

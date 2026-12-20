@@ -1,6 +1,6 @@
 ---
 title: Creamy Lamb Korma (Instant Pot)
-tags: []
+tags: [indian, lamb, instant pot, meat]
 source: https://spicecravings.com/lamb-korma-instant-pot-pressure-cooker
 time: 50 min
 ---

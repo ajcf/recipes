@@ -1,6 +1,6 @@
 ---
 title: BEST Sweet and Sour Sauce
-tags: []
+tags: [asian, sauces]
 source: https://www.daringgourmet.com/best-sweet-and-sour-sauce/
 time: 5 min
 ---

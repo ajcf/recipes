@@ -1,6 +1,6 @@
 ---
 title: Apple Coffee Cake with Crumble Topping and Brown Sugar Glaze
-tags: [dessert]
+tags: [dessert, cake, breakfast]
 source: http://www.foodnetwork.com/recipes/emeril-lagasse/apple-coffee-cake-with-crumble-topping-and-brown-sugar-glaze-recipe.html
 ---
 ## Ingredients

@@ -1,6 +1,6 @@
 ---
 title: Texas Oven-Roasted Beef Brisket
-tags: [meat]
+tags: [meat, beef]
 source: https://www.foodnetwork.com/recipes/texas-oven-roasted-beef-brisket-recipe-1915431
 ---
 ## Ingredients

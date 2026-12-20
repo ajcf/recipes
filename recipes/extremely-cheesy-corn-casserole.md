@@ -1,6 +1,6 @@
 ---
 title: Extremely Cheesy Corn Casserole
-tags: []
+tags: [sides, vegetarian]
 source: https://www.bonappetit.com/story/corn-cheese-casserole
 ---
 ## Ingredients

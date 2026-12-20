@@ -1,6 +1,6 @@
 ---
 title: Mexican Vegetarian Stuffed Peppers
-tags: []
+tags: [mexican, vegetarian]
 source: https://www.allrecipes.com/recipe/231514/vegetarian-mexican-inspired-stuffed-peppers/
 time: 55 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Salted Chocolate Chip Cookies
-tags: [dessert]
+tags: [dessert, cookies]
 source: http://barefeetinthekitchen.com/salted-chocolate-chip-cookies-recipe/
 time: 1 hr 31 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Hot and Sour Soup
-tags: [soups]
+tags: [soups, asian]
 source: https://www.gimmesomeoven.com/hot-and-sour-soup-recipe/
 time: 20 min
 ---

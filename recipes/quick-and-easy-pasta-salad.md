@@ -1,6 +1,6 @@
 ---
 title: Quick and Easy Pasta Salad
-tags: [casseroles]
+tags: [casseroles, pasta, salad, sides, vegetarian]
 source: https://www.inspiredtaste.net/38019/easy-pasta-salad-recipe/
 time: 20 min
 ---

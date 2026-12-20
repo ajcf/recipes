@@ -1,6 +1,6 @@
 ---
 title: Animal-Style Fries
-tags: []
+tags: [fried, sides]
 source: https://www.thekitchn.com/animal-style-fries-22925355
 ---
 ## Ingredients

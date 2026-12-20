@@ -1,6 +1,6 @@
 ---
 title: Zucchini & Chickpea Tagine with Couscous & Chermoula
-tags: []
+tags: [mediterranean, vegetarian]
 source: https://www.hellofresh.com/recipes/zucchini-chickpea-tagine-5e9dd16bdcfa5e7d9637724a
 time: 30 min
 ---

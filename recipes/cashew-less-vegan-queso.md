@@ -1,6 +1,6 @@
 ---
 title: Cashew-Less Vegan Queso
-tags: [vegan]
+tags: [vegan, mexican, appetizers, sauces, vegetarian]
 source: https://minimalistbaker.com/cashew-less-vegan-queso/
 time: 45 min
 ---

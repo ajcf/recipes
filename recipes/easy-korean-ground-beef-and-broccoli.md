@@ -1,6 +1,6 @@
 ---
 title: Easy Korean Ground Beef and Broccoli
-tags: [meat]
+tags: [meat, asian, beef]
 source: https://www.missinthekitchen.com/easy-korean-ground-beef-and-broccoli/
 time: 25 min
 ---

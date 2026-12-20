@@ -1,6 +1,6 @@
 ---
 title: Keftedakia (Greek Meatballs)
-tags: [meat]
+tags: [meat, mediterranean, beef, pork]
 source: http://www.food.com/recipe/keftedakia-greek-meatballs-59573
 time: 40 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Baked Brie in Puff Pastry
-tags: []
+tags: [appetizers, vegetarian]
 source: https://www.thekitchn.com/how-to-make-baked-brie-in-puff-pastry-226326
 ---
 ## Ingredients

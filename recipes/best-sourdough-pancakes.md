@@ -1,6 +1,6 @@
 ---
 title: Best Sourdough Pancakes
-tags: [sourdough]
+tags: [sourdough, breakfast]
 source: https://whatscookingamerica.net/Bread/SourdoughPancakes.htm
 time: 10 min
 ---

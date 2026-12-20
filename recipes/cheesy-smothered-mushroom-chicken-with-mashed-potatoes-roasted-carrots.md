@@ -1,6 +1,6 @@
 ---
 title: Cheesy Smothered Mushroom Chicken with Mashed Potatoes & Roasted Carrots
-tags: [meat]
+tags: [meat, chicken]
 source: https://www.hellofresh.com/recipes/cheesy-smothered-mushroom-chicken-5e39af7183a0800d1c552b18
 time: 40 min
 ---

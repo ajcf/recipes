@@ -1,6 +1,6 @@
 ---
 title: Baked Salmon Balls
-tags: [casseroles]
+tags: [casseroles, seafood, asian]
 source: https://www.mjandhungryman.com/spicy-asian-salmon-meatballs/
 time: 25 min
 ---

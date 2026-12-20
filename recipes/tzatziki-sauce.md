@@ -1,6 +1,6 @@
 ---
 title: Tzatziki Sauce
-tags: []
+tags: [mediterranean, sauces, vegetarian]
 source: https://www.loveandlemons.com/tzatziki-sauce/
 time: 5 min
 ---

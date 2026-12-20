@@ -1,6 +1,6 @@
 ---
 title: Best Damn Instant Pot Boneless Pork Chops
-tags: [meat]
+tags: [meat, pork, instant pot]
 source: https://recipeteacher.com/best-damn-instant-pot-boneless-pork-chops/
 time: 17 min
 ---

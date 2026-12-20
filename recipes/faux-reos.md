@@ -1,6 +1,6 @@
 ---
 title: Faux-Reos
-tags: [dessert]
+tags: [dessert, cookies]
 source: https://www.kingarthurflour.com/recipes/faux-reos-recipe
 time: 50 min
 ---

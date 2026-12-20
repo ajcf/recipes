@@ -1,6 +1,6 @@
 ---
 title: Szechuan-Style Easy Pork Stir Fry
-tags: [meat]
+tags: [meat, asian, pork]
 source: https://bellyfull.net/spicy-pork-asparagus-stir-fry/
 time: 25 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Popovers
-tags: [to try]
+tags: [to try, bread, breakfast]
 source: https://www.kingarthurflour.com/recipes/popovers-recipe
 time: 45 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Beef Stroganoff
-tags: [meat]
+tags: [meat, beef, pasta]
 source: http://thepioneerwoman.com/cooking/beef-stroganoff/
 time: 35 min
 ---

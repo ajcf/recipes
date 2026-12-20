@@ -1,6 +1,6 @@
 ---
 title: Pork Steaks
-tags: [meat]
+tags: [meat, pork]
 source: http://allrecipes.com/recipe/70463/pork-steaks/
 time: 45 min
 ---

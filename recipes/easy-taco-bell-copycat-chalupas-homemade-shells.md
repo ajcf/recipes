@@ -1,6 +1,6 @@
 ---
 title: Easy Taco Bell Copycat Chalupas (Homemade Shells)
-tags: [to try]
+tags: [to try, mexican, beef, fried, meat]
 source: https://bsugarmama.com/homemade-mexican-chalupas-recipe/
 time: 40 min
 ---

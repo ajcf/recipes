@@ -1,6 +1,6 @@
 ---
 title: Classic Lemon Meringue Pie
-tags: [dessert]
+tags: [dessert, pie]
 source: https://www.kingarthurflour.com/recipes/classic-lemon-meringue-pie-recipe
 time: 50 min
 ---

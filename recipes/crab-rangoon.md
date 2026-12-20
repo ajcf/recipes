@@ -1,6 +1,6 @@
 ---
 title: Crab Rangoon
-tags: []
+tags: [asian, fried, seafood, appetizers]
 source: https://www.spendwithpennies.com/crab-rangoon-crab-cream-cheese-filled-crispy-wontons/
 time: 23 min
 ---

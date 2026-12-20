@@ -1,6 +1,6 @@
 ---
 title: Tomato Basil Turkey Meatloaf
-tags: [whole30]
+tags: [whole30, meat]
 source: https://littlebitsof.com/2017/03/tomato-basil-turkey-meatloaf/
 time: 30 min
 ---

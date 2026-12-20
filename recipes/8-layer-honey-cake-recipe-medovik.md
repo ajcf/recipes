@@ -1,6 +1,6 @@
 ---
 title: 8-Layer Honey Cake Recipe (Medovik)
-tags: [to try]
+tags: [to try, cake, dessert]
 source: https://natashaskitchen.com/8-layer-honey-cake-recipe-medovik/
 time: 10 hr 25 min
 ---

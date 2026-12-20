@@ -1,6 +1,6 @@
 ---
 title: Borscht Recipe with Meat
-tags: []
+tags: [soups, beef, meat]
 source: http://natashaskitchen.com/2014/02/08/borscht-recipe-with-meat/
 time: 2 hr
 ---

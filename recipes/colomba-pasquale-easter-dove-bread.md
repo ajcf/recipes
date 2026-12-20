@@ -1,6 +1,6 @@
 ---
 title: Colomba Pasquale (Easter Dove Bread)
-tags: [to try]
+tags: [to try, bread, italian]
 source: https://www.kingarthurflour.com/recipes/colomba-pasquale-easter-dove-bread-recipe
 time: 11 hr 48 min
 ---

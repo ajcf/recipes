@@ -1,6 +1,6 @@
 ---
 title: Homemade Hot Honey Pizza with Pepperoni
-tags: []
+tags: [pizza, italian, pork, meat]
 source: https://thepracticalkitchen.com/hot-honey-pizza/
 time: 1 hr
 ---

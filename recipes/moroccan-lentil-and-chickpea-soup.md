@@ -1,6 +1,6 @@
 ---
 title: Moroccan Lentil and Chickpea Soup
-tags: [soups]
+tags: [soups, mediterranean, vegetarian]
 source: https://www.food.com/amp/recipe/moroccan-lentil-and-chickpea-soup-211997
 time: 1 hr 10 min
 ---

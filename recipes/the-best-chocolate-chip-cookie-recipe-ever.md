@@ -1,6 +1,6 @@
 ---
 title: The Best Chocolate Chip Cookie Recipe Ever
-tags: []
+tags: [cookies, dessert]
 source: https://joyfoodsunshine.com/the-most-amazing-chocolate-chip-cookies/
 time: 30 min
 ---

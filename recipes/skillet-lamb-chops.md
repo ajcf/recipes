@@ -1,6 +1,6 @@
 ---
 title: Skillet Lamb Chops
-tags: [meat]
+tags: [meat, lamb]
 source: http://www.tasteofhome.com/recipes/skillet-lamb-chops
 time: 45 min
 ---

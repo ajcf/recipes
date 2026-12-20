@@ -1,6 +1,6 @@
 ---
 title: Citrus Surprise Grapefruit Cake
-tags: [dessert]
+tags: [dessert, cake]
 source: https://www.kingarthurflour.com/recipes/citrus-surprise-grapefruit-cake-recipe
 time: 55 min
 ---

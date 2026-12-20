@@ -1,6 +1,6 @@
 ---
 title: Classic Pumpkin Pie
-tags: [dessert]
+tags: [dessert, pie]
 source: https://www.williams-sonoma.com/m/recipe/classic-pumpkin-pie.html
 time: 1 hr 50 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Maple Walnut Biscotti
-tags: [dessert]
+tags: [dessert, cookies, italian]
 source: http://www.kingarthurflour.com/recipes/maple-walnut-biscotti-recipe
 time: 1 hr 15 min
 ---

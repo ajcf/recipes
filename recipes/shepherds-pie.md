@@ -1,6 +1,6 @@
 ---
 title: Shepherd's Pie
-tags: []
+tags: [lamb, meat]
 source: https://www.foodnetwork.com/recipes/alton-brown/shepherds-pie-recipe2-1942900
 ---
 ## Ingredients

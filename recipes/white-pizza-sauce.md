@@ -1,6 +1,6 @@
 ---
 title: White Pizza Sauce
-tags: []
+tags: [sauces, pizza, italian]
 source: https://www.food.com/amp/recipe/white-pizza-sauce-279060
 time: 10 min
 ---

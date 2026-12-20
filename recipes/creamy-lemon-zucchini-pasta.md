@@ -1,6 +1,6 @@
 ---
 title: Creamy Lemon Zucchini Pasta
-tags: []
+tags: [pasta, vegetarian]
 source: https://www.bonappetit.com/recipe/creamy-lemon-zucchini-pasta
 ---
 ## Ingredients

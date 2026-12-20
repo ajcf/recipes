@@ -1,6 +1,6 @@
 ---
 title: Mushroom Sauce for Steak
-tags: []
+tags: [sauces]
 source: https://www.lecremedelacrumb.com/mushroom-sauce-for-steak/
 time: 15 min
 ---

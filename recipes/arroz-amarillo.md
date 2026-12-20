@@ -1,5 +1,5 @@
 ---
 title: Arroz Amarillo
-tags: [casseroles]
+tags: [casseroles, latin, rice, sides]
 source: http://www.elboricua.com/recipes_ArrozAmarillo.html
 ---

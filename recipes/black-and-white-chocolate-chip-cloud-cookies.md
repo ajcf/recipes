@@ -1,6 +1,6 @@
 ---
 title: Black and White Chocolate Chip Cloud Cookies
-tags: [dessert]
+tags: [dessert, cookies]
 source: http://www.skinnytaste.com/2011/03/black-and-white-chocolate-chip-clouds.html
 time: 1 hr
 ---

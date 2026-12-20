@@ -1,6 +1,6 @@
 ---
 title: Smoked Pork Shoulder
-tags: [meat]
+tags: [meat, pork]
 source: https://www.thechunkychef.com/smoked-pork-shoulder/
 time: 8 hr 45 min
 ---

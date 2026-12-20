@@ -1,6 +1,6 @@
 ---
 title: Red Potato Salad
-tags: []
+tags: [salad, sides, vegetarian]
 source: https://www.tasteofhome.com/recipes/red-potato-and-egg-salad/
 time: 40 min
 ---

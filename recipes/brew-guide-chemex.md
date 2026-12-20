@@ -1,5 +1,5 @@
 ---
 title: "Brew Guide: Chemex"
-tags: []
+tags: [drinks]
 source: https://www.stumptowncoffee.com/pages/brew-guide-chemex
 ---

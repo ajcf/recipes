@@ -1,6 +1,6 @@
 ---
 title: Eggplant Pasta
-tags: []
+tags: [pasta, vegetarian, italian]
 source: http://altonbrown.com/eggplant-pasta-recipe/
 time: 50 min
 ---

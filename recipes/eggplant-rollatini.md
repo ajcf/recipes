@@ -1,6 +1,6 @@
 ---
 title: Eggplant Rollatini
-tags: [casseroles]
+tags: [casseroles, italian, vegetarian]
 source: https://www.foodnetwork.com/recipes/giada-de-laurentiis/eggplant-rollatini-recipe2-1913538
 ---
 ## Ingredients

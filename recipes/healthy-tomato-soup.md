@@ -1,6 +1,6 @@
 ---
 title: Healthy Tomato Soup
-tags: []
+tags: [soups]
 source: https://www.littlebroken.com/2017/06/10/creamy-roasted-tomato-and-basil-soup-no-cream-or-cream-alikes/
 time: 1 hr 45 min
 ---

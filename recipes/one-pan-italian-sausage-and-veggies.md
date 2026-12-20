@@ -1,6 +1,6 @@
 ---
 title: One Pan Italian Sausage and Veggies
-tags: [whole30]
+tags: [whole30, chicken, italian, meat]
 source: https://www.chelseasmessyapron.com/one-pan-healthy-italian-sausage-veggies/
 time: 55 min
 ---

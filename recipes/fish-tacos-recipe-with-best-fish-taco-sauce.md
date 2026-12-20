@@ -1,6 +1,6 @@
 ---
 title: Fish Tacos Recipe with Best Fish Taco Sauce!
-tags: []
+tags: [mexican, seafood]
 source: https://natashaskitchen.com/fish-tacos-recipe/
 time: 55 min
 ---

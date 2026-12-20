@@ -1,6 +1,6 @@
 ---
 title: Butternut Squash and Spinach Lasagna
-tags: [casseroles]
+tags: [casseroles, pasta, italian, vegetarian]
 source: https://juliasalbum.com/butternut-squash-and-spinach-lasagna/
 time: 1 hr 10 min
 ---

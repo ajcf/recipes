@@ -1,6 +1,6 @@
 ---
 title: Homemade Naan
-tags: [to try]
+tags: [to try, indian, bread]
 source: https://www.budgetbytes.com/naan/
 time: 1 hr 55 min
 ---

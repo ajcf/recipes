@@ -1,6 +1,6 @@
 ---
 title: Naan (The Best Recipe!)
-tags: []
+tags: [indian, bread]
 source: http://rasamalaysia.com/naan-recipe/2/
 time: 1 hr 40 min
 ---

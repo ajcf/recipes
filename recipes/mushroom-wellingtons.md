@@ -1,6 +1,6 @@
 ---
 title: Mushroom wellingtons
-tags: []
+tags: [vegetarian]
 source: http://www.bbcgoodfood.com/recipes/12804/melty-mushroom-wellingtons
 time: 1 hr 20 min
 ---

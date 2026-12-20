@@ -1,6 +1,6 @@
 ---
 title: Easy Instant Pot Lamb Shanks With Tomato
-tags: [meat]
+tags: [meat, lamb, instant pot, mediterranean]
 source: https://www.wenthere8this.com/instant-pot-lamb-shanks/
 time: 1 hr 25 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: French Onion Soup Pork Chops
-tags: [meat]
+tags: [meat, pork]
 source: http://bakeatmidnite.com/french-onion-soup-pork-chops/
 time: 50 min
 ---

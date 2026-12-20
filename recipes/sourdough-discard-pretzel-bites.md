@@ -1,6 +1,6 @@
 ---
 title: Sourdough Discard Pretzel Bites
-tags: []
+tags: [sourdough, bread, appetizers]
 source: https://www.thisjess.com/sourdough-discard-pretzel-bites/
 time: 1 hr 25 min
 ---

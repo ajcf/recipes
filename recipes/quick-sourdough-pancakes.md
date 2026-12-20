@@ -1,6 +1,6 @@
 ---
 title: Quick Sourdough Pancakes
-tags: [sourdough]
+tags: [sourdough, breakfast]
 source: http://www.food.com/recipe/quick-sourdough-pancakes-329255
 time: 7 min
 ---

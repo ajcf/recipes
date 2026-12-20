@@ -1,6 +1,6 @@
 ---
 title: Instant Pot Korean Short Ribs
-tags: []
+tags: [asian, beef, instant pot, meat]
 source: https://mykoreankitchen.com/instant-pot-short-ribs/
 time: 1 hr 10 min
 ---

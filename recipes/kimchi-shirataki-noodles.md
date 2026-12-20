@@ -1,5 +1,5 @@
 ---
 title: Kimchi shirataki noodles
-tags: [meat]
+tags: [meat, asian, noodles]
 source: https://www.kitchenstories.com/en/recipes/kimchi-shirataki-noodles
 ---

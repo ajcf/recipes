@@ -1,6 +1,6 @@
 ---
 title: Balsamic Chicken with Corn and Swiss Chard
-tags: []
+tags: [chicken, meat]
 source: https://www.foodnetwork.com/recipes/food-network-kitchen/balsamic-chicken-with-corn-and-swiss-chard-3363137
 ---
 ## Ingredients

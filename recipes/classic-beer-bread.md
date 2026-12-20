@@ -1,6 +1,6 @@
 ---
 title: Classic Beer Bread
-tags: [to try]
+tags: [to try, bread]
 source: https://www.kingarthurflour.com/recipes/classic-beer-bread-recipe
 time: 48 min
 ---

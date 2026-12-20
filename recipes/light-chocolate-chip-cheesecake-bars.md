@@ -1,6 +1,6 @@
 ---
 title: Light Chocolate Chip Cheesecake Bars
-tags: [dessert]
+tags: [dessert, cake]
 source: https://sallysbakingaddiction.com/2013/08/12/skinny-raspberry-swirl-cheesecake-bars/
 time: 4 hr
 ---

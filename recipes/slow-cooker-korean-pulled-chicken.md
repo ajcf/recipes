@@ -1,6 +1,6 @@
 ---
 title: Slow Cooker Korean Pulled Chicken
-tags: [meat]
+tags: [meat, asian, chicken, slow cooker]
 source: https://www.destinationdelish.com/slow-cooker-korean-pulled-chicken/
 ---
 ## Ingredients

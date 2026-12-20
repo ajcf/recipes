@@ -1,6 +1,6 @@
 ---
 title: Korean Pulled Chicken Tacos
-tags: [meat]
+tags: [meat, asian, mexican, chicken]
 source: https://www.destinationdelish.com/korean-pulled-chicken-tacos/
 time: 10 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Norwegian Sour Cream Cake
-tags: [dessert]
+tags: [dessert, cake]
 source: http://www.kingarthurflour.com/recipes/norwegian-sour-cream-cake-recipe
 time: 1 hr 15 min
 ---

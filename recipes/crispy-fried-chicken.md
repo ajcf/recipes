@@ -1,6 +1,6 @@
 ---
 title: Crispy Fried Chicken
-tags: [dessert]
+tags: [dessert, chicken, fried, meat]
 source: https://thestayathomechef.com/fried-chicken/
 time: 4 hr 50 min
 ---

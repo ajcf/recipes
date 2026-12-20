@@ -1,6 +1,6 @@
 ---
 title: White Chocolate, Cranberry, and Macadamia Nut Cookies
-tags: [dessert]
+tags: [dessert, cookies]
 source: http://www.epicurious.com/recipes/food/views/white-chocolate-cranberry-and-macadamia-nut-cookies-236823
 ---
 ## Ingredients

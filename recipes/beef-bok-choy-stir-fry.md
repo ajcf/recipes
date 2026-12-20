@@ -1,6 +1,6 @@
 ---
 title: Beef & Bok Choy Stir Fry
-tags: [meat]
+tags: [meat, asian, beef]
 source: https://www.spendwithpennies.com/beef-bok-choy-stir-fry/
 time: 1 hr
 ---

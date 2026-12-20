@@ -1,6 +1,6 @@
 ---
 title: Quick Pork Carnitas Tacos
-tags: []
+tags: [mexican, pork, meat]
 source: https://diethood.com/quick-pork-carnitas-tacos/
 time: 25 min
 ---

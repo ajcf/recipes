@@ -1,6 +1,6 @@
 ---
 title: The Best Juicy Skillet Pork Chops
-tags: []
+tags: [pork, meat]
 source: https://www.inspiredtaste.net/37062/juicy-skillet-pork-chops/
 time: 45 min
 ---

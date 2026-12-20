@@ -1,6 +1,6 @@
 ---
 title: Quinoa and Sweet Potato Bakes
-tags: [to try]
+tags: [to try, vegetarian]
 source: https://www.epicurious.com/recipes/food/views/quinoa-and-sweet-potato-bakes
 ---
 ## Ingredients

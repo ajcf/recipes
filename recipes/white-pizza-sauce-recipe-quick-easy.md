@@ -1,6 +1,6 @@
 ---
 title: White Pizza Sauce Recipe (Quick & Easy)
-tags: []
+tags: [sauces, pizza, italian]
 source: https://natashaskitchen.com/white-pizza-sauce/
 time: 5 min
 ---

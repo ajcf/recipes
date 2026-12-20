@@ -1,6 +1,6 @@
 ---
 title: Belgian-Style Yeast Waffles
-tags: [meat]
+tags: [meat, breakfast]
 source: https://www.kingarthurflour.com/recipes/belgian-style-yeast-waffles-recipe
 time: 58 min
 ---

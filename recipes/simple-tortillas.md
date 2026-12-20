@@ -1,6 +1,6 @@
 ---
 title: Simple Tortillas
-tags: [to try]
+tags: [to try, mexican, bread]
 source: https://www.kingarthurflour.com/recipes/simple-tortillas-recipe
 time: 35 min
 ---

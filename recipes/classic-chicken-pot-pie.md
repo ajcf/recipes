@@ -1,6 +1,6 @@
 ---
 title: Classic Chicken Pot Pie
-tags: [meat]
+tags: [meat, chicken]
 source: http://www.kingarthurflour.com/recipes/classic-chicken-pot-pie-recipe
 time: 2 hr 5 min
 ---

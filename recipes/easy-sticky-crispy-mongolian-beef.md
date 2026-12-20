@@ -1,6 +1,6 @@
 ---
 title: Easy Sticky Crispy Mongolian Beef
-tags: []
+tags: [asian, beef, fried, meat]
 source: https://www.sweetteaandthyme.com/mongolian-beef/
 time: 25 min
 ---

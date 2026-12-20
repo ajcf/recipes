@@ -1,6 +1,6 @@
 ---
 title: Simple Roast Chicken
-tags: [meat]
+tags: [meat, chicken]
 source: http://www.epicurious.com/recipes/food/views/my-favorite-simple-roast-chicken-231348?
 ---
 ## Ingredients

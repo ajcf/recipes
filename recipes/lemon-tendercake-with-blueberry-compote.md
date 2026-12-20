@@ -1,6 +1,6 @@
 ---
 title: Lemon Tendercake with Blueberry Compote
-tags: [to try]
+tags: [to try, cake, dessert]
 source: https://www.kingarthurflour.com/recipes/lemon-tendercake-with-blueberry-compote-recipe
 time: 1 hr 2 min
 ---

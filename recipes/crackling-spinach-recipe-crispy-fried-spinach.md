@@ -1,6 +1,6 @@
 ---
 title: Crackling Spinach Recipe (Crispy Fried Spinach)
-tags: [casseroles]
+tags: [casseroles, asian, fried, vegetarian, sides]
 source: https://www.tarladalal.com/crackling-spinach-4131r
 time: 25 min
 ---

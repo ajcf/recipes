@@ -1,6 +1,6 @@
 ---
 title: Crunchy Fried Chickpeas (Oven, Stovetop, and Air Fryer)
-tags: []
+tags: [fried, vegetarian, appetizers]
 source: https://inquiringchef.com/pan-fried-crispy-chickpeas-with-lime/
 time: 25 min
 ---

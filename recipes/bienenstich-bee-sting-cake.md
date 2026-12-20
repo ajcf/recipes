@@ -1,6 +1,6 @@
 ---
 title: Bienenstich (Bee Sting Cake)
-tags: [to try]
+tags: [to try, cake, dessert]
 source: https://www.kingarthurflour.com/recipes/bienenstich-recipe
 time: 3 hr
 ---

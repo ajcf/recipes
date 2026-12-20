@@ -1,6 +1,6 @@
 ---
 title: Broccoli Cheddar Soup
-tags: [soups]
+tags: [soups, vegetarian]
 source: https://www.bonappetit.com/recipe/broccoli-cheddar-soup
 ---
 ## Ingredients

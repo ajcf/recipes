@@ -1,6 +1,6 @@
 ---
 title: Chicken Tikka Masala
-tags: [to try]
+tags: [to try, indian, chicken, meat]
 source: https://www.epicurious.com/recipes/food/views/chicken-tikka-masala-51171400
 ---
 ## Ingredients

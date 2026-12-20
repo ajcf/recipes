@@ -1,6 +1,6 @@
 ---
 title: Indian Lamb Curry
-tags: []
+tags: [indian, lamb, meat]
 source: https://dinnerthendessert.com/indian-lamb-curry/
 time: 1 hr
 ---

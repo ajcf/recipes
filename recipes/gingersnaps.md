@@ -1,6 +1,6 @@
 ---
 title: Gingersnaps
-tags: [to try]
+tags: [to try, cookies, dessert]
 source: https://www.kingarthurflour.com/recipes/gingersnaps-recipe
 time: 23 min
 ---

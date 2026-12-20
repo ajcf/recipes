@@ -1,6 +1,6 @@
 ---
 title: Easy Homemade Beef Stroganoff
-tags: []
+tags: [beef, pasta, meat]
 source: https://thesaltymarshmallow.com/easy-homemade-beef-stroganoff/
 time: 30 min
 ---

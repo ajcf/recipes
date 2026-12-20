@@ -1,6 +1,6 @@
 ---
 title: Halal Guys Chicken and Rice
-tags: []
+tags: [mediterranean, chicken, rice, meat]
 source: https://everylittlecrumb.com/halal-guys-chicken-and-rice/
 time: 20 min
 ---

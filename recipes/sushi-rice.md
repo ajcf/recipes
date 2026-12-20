@@ -1,6 +1,6 @@
 ---
 title: Sushi Rice
-tags: []
+tags: [asian, rice, sides]
 source: http://www.foodnetwork.com/recipes/alton-brown/sushi-rice-recipe-1944633
 ---
 ## Ingredients

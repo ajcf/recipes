@@ -1,6 +1,6 @@
 ---
 title: Bacon-Wrapped Scallops with Chili Butter
-tags: [whole30]
+tags: [whole30, seafood, pork, appetizers, meat]
 source: http://thepioneerwoman.com/cooking/bacon-wrapped-scallops-with-chili-butter/
 time: 35 min
 ---

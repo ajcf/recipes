@@ -1,6 +1,6 @@
 ---
 title: Tate's-Style Thin and Crispy Chocolate Chip Cookies
-tags: [to try]
+tags: [to try, cookies, dessert]
 source: https://www.seriouseats.com/recipes/2019/02/thin-and-crispy-chocolate-chip-cookies.html
 time: 2 hr 5 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Homemade Hot Pockets (Freezer Friendly)
-tags: []
+tags: [pork, meat]
 source: https://happymoneysaver.com/homemade-hot-pockets-scratch-freezer-friendly/
 time: 2 hr 15 min
 ---

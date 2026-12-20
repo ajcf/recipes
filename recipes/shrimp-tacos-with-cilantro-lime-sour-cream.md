@@ -1,6 +1,6 @@
 ---
 title: Shrimp Tacos with Cilantro-Lime Sour Cream
-tags: [casseroles]
+tags: [casseroles, mexican, seafood]
 source: https://www.lifesambrosia.com/shrimp-tacos-with-cilantro-lime-sour-cream-recipe/
 time: 28 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Cheesy No-Knead Burger Buns
-tags: []
+tags: [bread]
 source: https://www.kingarthurflour.com/recipes/no-knead-cheese-burger-buns-recipe
 time: 2 hr 29 min
 ---

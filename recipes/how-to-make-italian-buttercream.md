@@ -1,6 +1,6 @@
 ---
 title: How to Make Italian Buttercream
-tags: [dessert]
+tags: [dessert, cake]
 source: https://preppykitchen.com/how-to-make-italian-buttercream/
 time: 35 min
 ---

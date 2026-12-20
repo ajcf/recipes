@@ -1,6 +1,6 @@
 ---
 title: Mom’s Zucchini Bread
-tags: [dessert]
+tags: [dessert, bread]
 source: http://allrecipes.com/recipe/6698/moms-zucchini-bread/
 time: 1 hr 15 min
 ---

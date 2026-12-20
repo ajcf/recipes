@@ -1,6 +1,6 @@
 ---
 title: Lemon basil cooler
-tags: []
+tags: [drinks]
 source: https://www.cakenknife.com/lemon-basil-cooler/
 time: 25 min
 ---

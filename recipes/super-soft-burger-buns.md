@@ -1,6 +1,6 @@
 ---
 title: Super Soft Burger Buns
-tags: []
+tags: [bread]
 source: https://cloudykitchen.com/blog/super-soft-burger-buns/
 time: 3 hr 20 min
 ---

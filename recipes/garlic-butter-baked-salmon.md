@@ -1,6 +1,6 @@
 ---
 title: Garlic Butter Baked Salmon
-tags: []
+tags: [seafood]
 source: https://cafedelites.com/sheet-pan-garlic-butter-baked-salmon/
 time: 35 min
 ---

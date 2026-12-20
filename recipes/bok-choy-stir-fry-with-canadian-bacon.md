@@ -1,6 +1,6 @@
 ---
 title: Bok Choy Stir-Fry with Canadian Bacon
-tags: []
+tags: [asian, pork, meat]
 source: https://www.foodnetwork.com/recipes/food-network-kitchen/bok-choy-stir-fry-with-canadian-bacon-3363723
 ---
 ## Ingredients

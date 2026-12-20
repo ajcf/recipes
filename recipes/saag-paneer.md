@@ -1,10 +1,9 @@
 ---
 title: Saag Paneer
-tags: [casseroles]
+tags: [casseroles, indian, vegetarian]
 source: https://docs.google.com/document/d/1zavOAwbaMP5rn7qjvTM4rPdxH5_K1jlAUFD576f1VAI/edit
 ---
 ## Ingredients
-
 ### Paneer
 
 - Paneer
@@ -30,7 +29,6 @@ source: https://docs.google.com/document/d/1zavOAwbaMP5rn7qjvTM4rPdxH5_K1jlAUFD5
 - 0.25 - .3 c cream or 1 can coconut milk
 
 ## Steps
-
 ### Paneer
 
 1. Chop paneer into bite-size rectangles. Marinate for 30-60 minutes.

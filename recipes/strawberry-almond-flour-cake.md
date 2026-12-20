@@ -1,6 +1,6 @@
 ---
 title: Strawberry Almond Flour Cake
-tags: [dessert]
+tags: [dessert, cake]
 source: https://www.kingarthurflour.com/recipes/strawberry-almond-flour-cake-recipe
 time: 45 min
 ---

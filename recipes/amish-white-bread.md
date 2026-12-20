@@ -1,5 +1,5 @@
 ---
 title: Amish White Bread
-tags: []
+tags: [bread]
 source: http://allrecipes.com/recipe/6788/amish-white-bread/
 ---

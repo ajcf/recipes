@@ -1,6 +1,6 @@
 ---
 title: Creamy Pumpkin Gnocchi with Spinach and Sausage (30-Minute, One-Pan)
-tags: []
+tags: [pasta, pork, meat]
 source: https://juliasalbum.com/pumpkin-gnocchi/
 time: 30 min
 ---

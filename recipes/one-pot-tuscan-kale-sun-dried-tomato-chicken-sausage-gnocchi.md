@@ -1,6 +1,6 @@
 ---
 title: One Pot Tuscan Kale, Sun Dried Tomato & Chicken Sausage Gnocchi
-tags: []
+tags: [pasta, chicken, italian, meat]
 source: https://withsaltandwit.com/one-pot-tuscan-kale-sun-dried-tomato-chicken-sausage-gnocchi/
 time: 20 min
 ---

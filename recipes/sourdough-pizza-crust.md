@@ -1,6 +1,6 @@
 ---
 title: Sourdough Pizza Crust
-tags: [sourdough]
+tags: [sourdough, pizza, italian]
 source: http://www.kingarthurflour.com/recipes/sourdough-pizza-crust-recipe
 time: 36 hr
 ---

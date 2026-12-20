@@ -1,6 +1,6 @@
 ---
 title: Chicken Marsala
-tags: [meat]
+tags: [meat, italian, chicken]
 source: https://www.epicurious.com/recipes/food/views/chicken-marsala-232152
 ---
 ## Ingredients

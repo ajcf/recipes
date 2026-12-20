@@ -1,6 +1,6 @@
 ---
 title: Fried Rice
-tags: []
+tags: [asian, rice, sides]
 source: https://www.gimmesomeoven.com/fried-rice-recipe/
 time: 15 min
 ---

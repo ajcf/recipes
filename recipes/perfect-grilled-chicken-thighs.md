@@ -1,6 +1,6 @@
 ---
 title: Perfect Grilled Chicken Thighs
-tags: [meat]
+tags: [meat, grilled, chicken]
 source: https://thesaltymarshmallow.com/perfect-grilled-chicken-thighs/
 time: 20 min
 ---

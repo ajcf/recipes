@@ -1,6 +1,6 @@
 ---
 title: Southern Fried Chicken and Waffles
-tags: []
+tags: [chicken, fried, breakfast, meat]
 source: https://www.sweetteaandthyme.com/fried-chicken-waffles-spicy-honey-sauce/
 time: 1 hr 30 min
 ---

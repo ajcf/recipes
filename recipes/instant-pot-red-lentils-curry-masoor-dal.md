@@ -1,6 +1,6 @@
 ---
 title: Instant Pot Red Lentils Curry (Masoor Dal)
-tags: []
+tags: [indian, vegetarian, instant pot]
 source: https://pipingpotcurry.com/red-lentil-masoor-dal-instant-pot/
 time: 25 min
 ---

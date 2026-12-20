@@ -1,6 +1,6 @@
 ---
 title: Shrimp Tacos with Slaw & Salsa
-tags: []
+tags: [mexican, seafood]
 source: https://www.amysnutritionkitchen.com/shrimp-tacos-with-slaw-salsa/
 time: 15 min
 ---

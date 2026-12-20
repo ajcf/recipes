@@ -1,6 +1,6 @@
 ---
 title: Beef Bourguignon
-tags: [meat]
+tags: [meat, beef]
 source: https://cafedelites.com/beef-bourguignon/
 time: 3 hr 45 min
 ---

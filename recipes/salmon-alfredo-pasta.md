@@ -1,6 +1,6 @@
 ---
 title: Salmon Alfredo Pasta
-tags: []
+tags: [pasta, seafood, italian]
 source: https://www.recipetineats.com/salmon-alfredo-pasta-done/
 time: 25 min
 ---

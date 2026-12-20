@@ -1,6 +1,6 @@
 ---
 title: Pork Stir Fry
-tags: []
+tags: [asian, pork, meat]
 source: https://www.spendwithpennies.com/pork-stir-fry/
 time: 45 min
 ---

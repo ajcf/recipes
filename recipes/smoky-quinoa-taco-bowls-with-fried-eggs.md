@@ -1,6 +1,6 @@
 ---
 title: Smoky Quinoa Taco Bowls with Fried Eggs
-tags: [to try]
+tags: [to try, mexican, vegetarian]
 source: https://www.thekitchn.com/quinoa-taco-bowls-recipe-23120414
 ---
 ## Ingredients

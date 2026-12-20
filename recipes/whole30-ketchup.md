@@ -1,6 +1,6 @@
 ---
 title: Whole30 Ketchup
-tags: [whole30]
+tags: [whole30, sauces]
 source: https://littlebitsof.com/2015/12/whole30-ketchup/
 ---
 ## Ingredients

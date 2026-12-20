@@ -1,6 +1,6 @@
 ---
 title: Instant Pot Short Ribs
-tags: [meat]
+tags: [meat, beef, instant pot]
 source: https://www.pressurecookrecipes.com/instant-pot-short-ribs/
 time: 1 hr 40 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Raw Beet Salad with Goat Cheese
-tags: []
+tags: [salad, vegetarian]
 source: https://familystylefood.com/candy-cane-beet-salad-with-pistachios-goat-cheese/
 time: 15 min
 ---

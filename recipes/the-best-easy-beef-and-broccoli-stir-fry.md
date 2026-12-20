@@ -1,6 +1,6 @@
 ---
 title: The Best Easy Beef and Broccoli Stir-Fry
-tags: [to try]
+tags: [to try, asian, beef, meat]
 source: http://www.geniuskitchen.com/recipe/the-best-easy-beef-and-broccoli-stir-fry-99476
 time: 25 min
 ---

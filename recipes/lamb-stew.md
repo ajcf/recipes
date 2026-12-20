@@ -1,6 +1,6 @@
 ---
 title: Lamb Stew
-tags: [meat]
+tags: [meat, lamb, soups]
 source: https://natashaskitchen.com/lamb-stew-recipe/
 time: 2 hr 50 min
 ---

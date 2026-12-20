@@ -1,6 +1,6 @@
 ---
 title: Ham Potato Soup
-tags: [soups]
+tags: [soups, pork, meat]
 source: https://cafedelites.com/ham-potato-soup/
 time: 40 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Sourdough Focaccia with Rosemary and Garlic
-tags: [sourdough]
+tags: [sourdough, bread, italian, needs recipe]
 source: http://www.culturesforhealth.com/learn/recipe/sourdough-recipes/sourdough-focaccia-rosemary-garlic/
 time: 3 hr 15 min
 ---

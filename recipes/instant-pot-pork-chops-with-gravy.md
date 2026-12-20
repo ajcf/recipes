@@ -1,6 +1,6 @@
 ---
 title: Instant Pot Pork Chops with Gravy
-tags: []
+tags: [pork, instant pot, meat]
 source: https://thesaltymarshmallow.com/instant-pot-pork-chops-with-gravy/
 time: 25 min
 ---

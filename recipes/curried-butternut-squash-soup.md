@@ -1,6 +1,6 @@
 ---
 title: Curried Butternut Squash Soup
-tags: [soups]
+tags: [soups, vegetarian, indian]
 source: http://minimalistbaker.com/curried-butternut-squash-soup/
 time: 30 min
 ---

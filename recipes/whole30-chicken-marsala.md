@@ -1,6 +1,6 @@
 ---
 title: Whole30 Chicken Marsala
-tags: [whole30]
+tags: [whole30, chicken, italian, meat]
 source: http://www.thedefineddish.com/whole30-chicken-marsala/
 time: 40 min
 ---

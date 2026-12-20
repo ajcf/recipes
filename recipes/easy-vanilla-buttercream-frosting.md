@@ -1,6 +1,6 @@
 ---
 title: Easy Vanilla Buttercream Frosting
-tags: [dessert]
+tags: [dessert, cake]
 source: http://www.kingarthurflour.com/recipes/easy-vanilla-buttercream-frosting-recipe
 time: 20 min
 ---

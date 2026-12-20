@@ -1,6 +1,6 @@
 ---
 title: Berry Tiramisu
-tags: [to try]
+tags: [to try, dessert, italian]
 source: https://www.kingarthurflour.com/recipes/berry-tiramisu-recipe
 time: 2 hr 5 min
 ---

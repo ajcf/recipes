@@ -1,6 +1,6 @@
 ---
 title: Tangy Mexican Coleslaw
-tags: []
+tags: [mexican, salad, sides, vegetarian]
 source: https://www.foodiecrush.com/easy-mexican-coleslaw-recipe/
 time: 35 min
 ---

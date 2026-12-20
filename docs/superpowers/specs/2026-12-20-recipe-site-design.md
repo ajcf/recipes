@@ -49,7 +49,8 @@ One file per recipe, `recipes/<name>.md`:
     ## Notes
 
 Only `title` is required. With no tags, the site shows `untagged`. With no
-ingredients or steps, it shows `link only` and a button to the original.
+ingredients, steps or notes, it gets the tag `needs recipe` automatically and a
+button to the original. The tag goes away once the recipe is filled in.
 
 ## The site
 
@@ -61,12 +62,16 @@ See `mockup.html`.
   times. Times appear only on recipe pages. Type is Cochin, which comes with
   Macs and iPhones; other devices fall back to a similar serif.
 
-- Home: search by name or ingredient, tags with counts, alphabetical list.
+- Home: search by name or ingredient, tags with counts, list in a random order
+  that changes on each visit.
+- On phones the tags are behind a Tags button; chosen tags stay visible.
+- Recipes tagged `to try` are hidden until that tag is chosen or typed in the
+  search box. Other tags' numbers leave them out.
 - Choosing several tags shows recipes that have all of them.
 - Recipe: title, time, source, tags, photo if there is one, ingredients, steps,
   notes. Photos never appear on the main page, and a recipe without one has no
   empty placeholder.
-- Back returns to the same filters and place in the list.
+- Back returns to the same filters, order and place in the list.
 - Built with Eleventy, a small tool that turns text files into web pages.
   GitHub rebuilds and publishes after each push to `main`. A file with a
   mistake stops the publish with a message naming it; the old site stays up.

@@ -1,6 +1,6 @@
 ---
 title: Maple Shortbread Sandwich Cookies
-tags: [to try]
+tags: [to try, cookies, dessert]
 source: https://www.kingarthurbaking.com/recipes/maple-shortbread-sandwich-cookies-recipe
 time: 1 hr 52 min
 ---

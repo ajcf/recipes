@@ -1,6 +1,6 @@
 ---
 title: Easy Bagel
-tags: [to try]
+tags: [to try, bread, breakfast]
 source: https://www.skinnytaste.com/easy-bagel-recipe/
 time: 30 min
 ---

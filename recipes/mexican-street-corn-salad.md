@@ -1,6 +1,6 @@
 ---
 title: Mexican Street Corn Salad
-tags: [meat]
+tags: [meat, mexican, salad, sides, vegetarian]
 source: https://www.eatingbirdfood.com/mexican-street-corn-salad/
 time: 20 min
 ---

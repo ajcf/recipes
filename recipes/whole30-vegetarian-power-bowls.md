@@ -1,6 +1,6 @@
 ---
 title: Whole30 Vegetarian Power Bowls
-tags: [whole30]
+tags: [whole30, vegetarian]
 source: https://www.wellplated.com/whole30-vegetarian-power-bowls/
 time: 50 min
 ---

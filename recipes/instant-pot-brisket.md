@@ -1,6 +1,6 @@
 ---
 title: Instant Pot Brisket
-tags: [meat]
+tags: [meat, beef, instant pot]
 source: https://www.pressurecookrecipes.com/instant-pot-brisket/
 time: 1 hr 55 min
 ---

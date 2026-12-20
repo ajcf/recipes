@@ -1,6 +1,6 @@
 ---
 title: Grilled Jalapeno Poppers
-tags: [casseroles]
+tags: [casseroles, grilled, appetizers, pork, mexican, meat]
 source: https://www.chilipeppermadness.com/recipes/grilled-jalapeno-poppers/
 time: 15 min
 ---

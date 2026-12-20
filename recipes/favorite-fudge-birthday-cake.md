@@ -1,6 +1,6 @@
 ---
 title: Favorite Fudge Birthday Cake
-tags: [dessert]
+tags: [dessert, cake]
 source: https://www.kingarthurflour.com/recipes/favorite-fudge-birthday-cake-recipe
 time: 1 hr
 ---

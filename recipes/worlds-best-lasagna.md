@@ -1,6 +1,6 @@
 ---
 title: World’s Best Lasagna
-tags: [casseroles]
+tags: [casseroles, pasta, beef, pork, italian, meat]
 source: http://allrecipes.com/recipe/23600/worlds-best-lasagna/
 time: 3 hr 15 min
 ---

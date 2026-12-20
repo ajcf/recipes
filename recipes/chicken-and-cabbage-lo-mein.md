@@ -1,6 +1,6 @@
 ---
 title: Chicken and Cabbage Lo Mein
-tags: [whole30]
+tags: [whole30, asian, chicken, noodles, meat]
 source: http://www.thedefineddish.com/chicken-and-cabbage-lo-mein/
 time: 35 min
 ---

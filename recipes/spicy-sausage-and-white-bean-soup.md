@@ -1,6 +1,6 @@
 ---
 title: Spicy Sausage and White Bean Soup
-tags: [soups]
+tags: [soups, meat]
 source: https://www.bonappetit.com/recipe/spicy-sausage-and-white-bean-soup
 ---
 ## Ingredients

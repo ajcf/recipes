@@ -1,6 +1,6 @@
 ---
 title: Malai Kofta Recipe (Restaurant Style)
-tags: []
+tags: [indian, vegetarian]
 source: https://www.indianhealthyrecipes.com/malai-kofta-recipe/
 time: 1 hr 10 min
 ---

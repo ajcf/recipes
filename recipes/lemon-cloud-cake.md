@@ -1,6 +1,6 @@
 ---
 title: Lemon Cloud Cake
-tags: [dessert]
+tags: [dessert, cake]
 source: http://www.kingarthurflour.com/recipes/lemon-cloud-cake-recipe
 time: 5 hr 2 min
 ---

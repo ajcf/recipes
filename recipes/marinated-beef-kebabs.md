@@ -1,6 +1,6 @@
 ---
 title: Marinated Beef Kebabs
-tags: []
+tags: [beef, grilled, meat]
 source: https://www.recipetineats.com/marinated-beef-kabobs/
 time: 23 min
 ---

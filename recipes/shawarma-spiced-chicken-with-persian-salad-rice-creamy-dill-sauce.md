@@ -1,6 +1,6 @@
 ---
 title: Shawarma-Spiced Chicken with Persian Salad, Rice & Creamy Dill Sauce
-tags: []
+tags: [mediterranean, chicken, rice, meat]
 source: https://www.hellofresh.com/recipes/one-pan-shawarma-spiced-chicken-5ec3e5b9396a614ee146c75a
 time: 20 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Easy Sirloin Steak Tips (Tender, Juicy, and Flavorful)
-tags: [meat]
+tags: [meat, beef]
 source: https://jenniferbanz.com/the-easiest-steak-tips-recipe
 time: 30 min
 ---

@@ -1,6 +1,6 @@
 ---
 title: Beer-Battered Fish and Chips
-tags: []
+tags: [seafood, fried]
 source: https://www.foodnetwork.com/fnk/recipes/beer-battered-fish-and-chips-9417757.amp
 ---
 ## Ingredients

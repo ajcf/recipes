@@ -1,6 +1,6 @@
 ---
 title: Caramelized Cabbage Butter Pasta
-tags: []
+tags: [pasta, vegetarian]
 source: https://www.thekitchn.com/caramelized-cabbage-butter-pasta-recipe-23245033
 ---
 ## Ingredients

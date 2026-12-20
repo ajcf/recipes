@@ -1,6 +1,6 @@
 ---
 title: Baked Teriyaki Chicken
-tags: []
+tags: [asian, chicken, meat]
 source: https://www.allrecipes.com/recipe/9023/baked-teriyaki-chicken/
 time: 1 hr 5 min
 ---

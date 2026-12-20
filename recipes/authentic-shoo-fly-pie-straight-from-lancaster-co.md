@@ -1,6 +1,6 @@
 ---
 title: Authentic Shoo Fly Pie (Straight from Lancaster Co.)
-tags: [to try]
+tags: [to try, pie, dessert]
 source: https://www.geniuskitchen.com/recipe/authentic-shoo-fly-pie-straight-from-lancaster-co-163320
 time: 45 min
 ---

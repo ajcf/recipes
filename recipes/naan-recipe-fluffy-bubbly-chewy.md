@@ -1,6 +1,6 @@
 ---
 title: Naan recipe – fluffy, bubbly, chewy!
-tags: []
+tags: [indian, bread]
 source: https://www.recipetineats.com/naan-recipe/
 time: 10 min
 ---

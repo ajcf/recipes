@@ -1,6 +1,6 @@
 ---
 title: Bakery-Style Chocolate Chip Muffins
-tags: []
+tags: [breakfast, bread]
 source: https://sallysbakingaddiction.com/bakery-style-chocolate-chip-muffins/
 time: 45 min
 ---

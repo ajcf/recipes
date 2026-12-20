@@ -1,6 +1,6 @@
 ---
 title: Almond Cloud Cookies
-tags: [to try]
+tags: [to try, cookies, dessert]
 source: https://www.kingarthurflour.com/recipes/almond-cloud-cookies-recipe
 time: 35 min
 ---

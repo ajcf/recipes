@@ -1,6 +1,6 @@
 ---
 title: Classic Chocolate Chip Cookies
-tags: [dessert]
+tags: [dessert, cookies]
 source: https://www.kingarthurflour.com/recipes/chocolate-chip-cookies-recipe
 time: 36 min
 ---

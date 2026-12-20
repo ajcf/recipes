@@ -1,6 +1,6 @@
 ---
 title: Salmon Sushi Bake
-tags: [to try]
+tags: [to try, asian, seafood, rice]
 source: https://eatingforluu.com/salmon-sushi-bake/
 time: 30 min
 ---

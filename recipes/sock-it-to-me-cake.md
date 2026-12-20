@@ -1,6 +1,6 @@
 ---
 title: Sock It to Me Cake
-tags: [to try]
+tags: [to try, cake, dessert]
 source: https://www.tasteofhome.com/article/how-to-make-sock-it-to-me-cake/
 time: 1 hr 25 min
 ---

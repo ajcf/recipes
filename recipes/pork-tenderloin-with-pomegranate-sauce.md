@@ -1,6 +1,6 @@
 ---
 title: Pork Tenderloin with Pomegranate Sauce
-tags: [meat]
+tags: [meat, pork]
 source: https://www.epicurious.com/recipes/food/views/pork-tenderloin-with-pomegranate-sauce-236404/amp
 ---
 ## Ingredients

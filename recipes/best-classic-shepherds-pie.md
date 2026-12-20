@@ -1,6 +1,6 @@
 ---
 title: Best Classic Shepherd’s Pie
-tags: [casseroles]
+tags: [casseroles, beef, meat]
 source: https://www.thewholesomedish.com/the-best-classic-shepherds-pie/
 time: 1 hr 10 min
 ---

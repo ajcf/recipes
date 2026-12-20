@@ -1,6 +1,6 @@
 ---
 title: Juicy Oven Baked Chicken Breast
-tags: [meat]
+tags: [meat, chicken]
 source: https://cafedelites.com/oven-baked-chicken-breast/
 time: 26 min
 ---

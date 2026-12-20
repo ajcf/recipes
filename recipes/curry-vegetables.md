@@ -1,6 +1,6 @@
 ---
 title: Curry Vegetables
-tags: []
+tags: [vegetarian, indian]
 source: https://www.bonappetit.com/recipe/curry-vegetables
 ---
 ## Ingredients

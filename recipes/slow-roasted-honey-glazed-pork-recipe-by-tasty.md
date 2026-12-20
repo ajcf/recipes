@@ -1,6 +1,6 @@
 ---
 title: Slow-roasted Honey Glazed Pork Recipe by Tasty
-tags: [meat]
+tags: [meat, pork]
 source: https://www.buzzfeed.com/alvinzhou/honey-pork
 time: 3 hr 10 min
 ---
