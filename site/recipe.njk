@@ -1,0 +1,37 @@
+---
+layout: page.njk
+base: "../../"
+pagination:
+  data: collection.recipes
+  size: 1
+  alias: r
+permalink: "r/{{ r.slug }}/index.html"
+eleventyComputed:
+  pageTitle: "{{ r.title | safe }}"
+---
+<div class="inner wide">
+<a class="back" id="back" href="../../">All recipes</a>
+<h1>{{ r.title }}</h1>
+{% if r.time or r.source %}<p class="facts">{% if r.time %}Takes {{ r.time }}. {% endif %}{% if r.source %}From <a href="{{ r.source }}" rel="noreferrer">{{ r.source | host }}</a>{% endif %}</p>{% endif %}
+<div class="tags recipe-tags">{% for t in r.tags %}<a class="tag" href="../../?tag={{ t | query }}">{{ t }}</a>{% endfor %}</div>
+{% if r.photo %}<img class="photo" src="../../photos/{{ r.photo | query }}" width="{{ r.photoSize.width }}" height="{{ r.photoSize.height }}" alt="{{ r.title }}">{% endif %}
+{% if r.linkOnly %}
+<div class="linkonly"><p>This recipe hasn't been copied in yet.</p><a class="open" href="{{ r.source }}" rel="noreferrer">Open the original</a></div>
+{% else %}
+<div class="body{% if not r.ingredients %} single{% endif %}">
+{% if r.ingredients %}<section class="ingredients"><h2>Ingredients</h2>{{ r.ingredients | md | safe }}</section>{% endif %}
+<div>
+{% if r.intro %}{{ r.intro | md | safe }}{% endif %}
+{% if r.steps %}<section><h2>Steps</h2>{{ r.steps | md | safe }}</section>{% endif %}
+{% for o in r.other %}<section><h2>{{ o.heading }}</h2>{{ o.text | md | safe }}</section>{% endfor %}
+{% if r.notes %}<section><h2>Notes</h2>{{ r.notes | md | safe }}</section>{% endif %}
+</div>
+</div>
+{% endif %}
+</div>
+<script>
+// Coming from the list, go back to it, so its filters and scroll position are kept.
+const back = document.getElementById("back");
+if (document.referrer.split(/[?#]/)[0] === back.href && history.length > 1)
+  back.addEventListener("click", e => { e.preventDefault(); history.back(); });
+</script>

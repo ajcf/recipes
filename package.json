@@ -1,0 +1,22 @@
+{
+  "name": "recipes",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "eleventy --serve",
+    "build": "eleventy",
+    "test": "node --test",
+    "add": "node scripts/add.js",
+    "photo": "node scripts/photo.js"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^3.1.8",
+    "cheerio": "^1.2.0",
+    "markdown-it": "^15.1.1",
+    "sharp": "^0.35.6",
+    "yaml": "^2.9.1"
+  }
+}

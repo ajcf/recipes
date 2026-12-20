@@ -1,0 +1,40 @@
+:root{--green:#173b2f;--paper:#fdfdfb;--ink:#20251f;--soft:#5d645c;--wine:#7a1b2e;--brass:#b08d4a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--green);color:var(--ink);font:20px/1.45 Cochin,"Hoefler Text","Iowan Old Style",Georgia,serif}
+main{display:block;background:var(--paper);margin:12px;min-height:calc(100vh - 24px);padding:26px 20px 44px;outline:1px solid var(--brass);outline-offset:-7px}
+.inner{max-width:680px;margin:auto}
+h1{font-size:46px;line-height:1.08;font-weight:400;color:var(--green);margin:0 0 14px;text-align:center;text-wrap:balance}
+h2{font-size:27px;font-weight:400;color:var(--wine);margin:0 0 8px}
+a{color:var(--wine);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+input{width:100%;font:inherit;color:inherit;padding:8px 4px;border:0;border-bottom:1px solid var(--green);border-radius:0;background:none;text-align:center;-webkit-appearance:none}
+input::placeholder{color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 4px;margin:14px 0 24px}
+.tag{display:inline-block;text-decoration:none;font:inherit;color:var(--green);background:none;border:0;min-height:42px;padding:6px 10px;cursor:pointer}
+.tag span{color:var(--soft);font-size:16px;margin-left:2px}
+.tag:hover{text-decoration:underline;text-underline-offset:4px}
+.tag[aria-pressed=true]{background:var(--wine);color:#fff}
+.tag[aria-pressed=true] span{color:#fff}
+.count{color:var(--soft);text-align:center;margin:0 0 10px}
+ul.list{list-style:none;margin:0;padding:0}
+.list a{display:block;padding:11px 0;text-decoration:none;color:inherit}
+.name{display:block;font-size:23px;line-height:1.2}
+.list a:hover .name{color:var(--wine)}
+.meta{display:block;font-size:18px;color:var(--soft)}
+.back{display:inline-block;padding:8px 0;margin-bottom:10px}
+.facts{text-align:center;margin:0}
+.recipe-tags{margin:6px 0 0}
+.body{display:grid;gap:28px;margin-top:26px}
+[hidden]{display:none!important}
+.none{text-align:center}
+.photo{display:block;width:auto;max-width:100%;height:auto;max-height:70vh;margin:24px auto 0}
+h1,.name,.body{overflow-wrap:break-word}
+h3{font-size:21px;font-weight:700;margin:18px 0 8px}
+section+section{margin-top:28px}
+.body.single{max-width:620px;margin-inline:auto}
+.body ul{list-style:none;padding:0;margin:0}.body li{margin-bottom:10px}.body ol{padding-left:26px;margin:0}
+.linkonly{text-align:center;margin-top:28px}
+.open{display:inline-block;background:var(--wine);color:#fff;padding:11px 22px;text-decoration:none}
+@media(min-width:760px){
+main{margin:22px;padding:48px 44px 64px}h1{font-size:68px}.name{font-size:25px}
+.wide{max-width:900px}.body:not(.single){grid-template-columns:270px minmax(0,1fr);gap:56px}.body{margin-top:40px}.ingredients{position:sticky;top:30px;align-self:start}}

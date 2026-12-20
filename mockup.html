@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Recipes (mockup)</title>
+<style>
+:root{--green:#173b2f;--paper:#fdfdfb;--ink:#20251f;--soft:#5d645c;--wine:#7a1b2e;--brass:#b08d4a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--green);color:var(--ink);font:20px/1.45 Cochin,"Hoefler Text","Iowan Old Style",Georgia,serif}
+#app{background:var(--paper);margin:12px;min-height:calc(100vh - 74px);padding:26px 20px 44px;outline:1px solid var(--brass);outline-offset:-7px}
+.in{max-width:680px;margin:auto}
+h1{font-size:46px;line-height:1.08;font-weight:400;color:var(--green);margin:0 0 14px;text-align:center;text-wrap:balance}
+h2{font-size:27px;font-weight:400;color:var(--wine);margin:0 0 8px}
+a{color:var(--wine);text-underline-offset:3px}
+:focus-visible{outline:2px solid var(--wine);outline-offset:3px}
+input{width:100%;font:inherit;color:inherit;padding:8px 4px;border:0;border-bottom:1px solid var(--green);border-radius:0;background:none;text-align:center;-webkit-appearance:none}
+input::placeholder{color:var(--soft)}
+.tags{display:flex;flex-wrap:wrap;justify-content:center;gap:2px 4px;margin:14px 0 24px}
+.tag{font:inherit;color:var(--green);background:none;border:0;min-height:42px;padding:6px 10px;cursor:pointer}
+.tag span{color:var(--soft);font-size:16px;margin-left:2px}
+.tag:hover{text-decoration:underline;text-underline-offset:4px}
+.tag[aria-pressed=true]{background:var(--wine);color:#fff}
+.tag[aria-pressed=true] span{color:#fff}
+.count{color:var(--soft);text-align:center;margin:0 0 10px}
+ul.list{list-style:none;margin:0;padding:0}
+.list a{display:block;padding:11px 0;text-decoration:none;color:inherit}
+.name{display:block;font-size:23px;line-height:1.2}
+.list a:hover .name{color:var(--wine)}
+.meta{display:block;font-size:18px;color:var(--soft)}
+.back{display:inline-block;padding:8px 0;margin-bottom:10px}
+.facts{text-align:center;margin:0}
+.recipe-tags{margin:6px 0 0}
+.body{display:grid;gap:28px;margin-top:26px}
+.body ul{list-style:none;padding:0;margin:0}.body li{margin-bottom:10px}.body ol{padding-left:26px;margin:0}
+.linkonly{text-align:center;margin-top:28px}
+.open{display:inline-block;background:var(--wine);color:#fff;padding:11px 22px;text-decoration:none}
+.note{color:#fff;text-align:center;font-size:16px;margin:0;padding:0 14px 14px}
+@media(min-width:760px){
+#app{margin:22px;padding:48px 44px 64px}h1{font-size:68px}.name{font-size:25px}
+.wide{max-width:900px}.body{grid-template-columns:270px 1fr;gap:56px;margin-top:40px}.ing{position:sticky;top:30px;align-self:start}}
+</style></head><body>
+<main id="app"><div class="in" id="in"></div></main>
+<p class="note">Mockup. Recipe names are from your bookmarks; tags, times, ingredients and steps are samples.</p>
+<script>
+const R=[
+["Marinated Beef Kabobs",["meat"],"25 min","recipetineats.com"],
+["Beef Bourguignon",["meat","soups"],"3 hr 45 min","cafedelites.com"],
+["Classic Chicken Pot Pie",["meat"],"2 hr 5 min","kingarthurflour.com"],
+["Skillet Lamb Chops",["meat"],"45 min","tasteofhome.com"],
+["Sourdough Pancakes",["sourdough"],"10 min","whatscookingamerica.net"],
+["Gingersnaps",["dessert","to try"],"23 min","kingarthurflour.com"],
+["Berry Tiramisu",["dessert","to try"],"2 hr 5 min","kingarthurflour.com"],
+["Classic Lemon Meringue Pie",["dessert"],"50 min","kingarthurflour.com"],
+["Healthy, Cheesy Taco Skillet",["casseroles"],"1 hr 5 min","thegarlicdiaries.com"],
+["The Best Macaroni & Cheese",["casseroles"],"1 hr","kitchentreaty.com"],
+["The Ultimate Aperol Sour",["drinks"],"","cocktailcontessa.com"],
+["Sweet Potato, Kale and Chickpea Soup",["soups","vegan"],"","cookieandkate.com",1],
+["Ham and Split Pea Soup",["soups"],"","allrecipes.com",1],
+["Easy Ground Beef Stir-Fry",["meat","whole30"],"","thedefineddish.com",1],
+["How to Make Seitan",["vegan","to try"],"","connoisseurusveg.com",1],
+["Shrimp Tacos with Slaw & Salsa",["untagged"],"15 min","amysnutritionkitchen.com"],
+["Easy Mexican Coleslaw",["untagged"],"35 min","foodiecrush.com"]
+].map(([t,g,m,s,l],i)=>({t,g,m,s,l,i})).sort((a,b)=>a.t.localeCompare(b.t));
+const ing=["1½ lb beef sirloin, cubed","¼ cup olive oil","3 tbsp soy sauce","2 tbsp lemon juice","3 cloves garlic, minced","1 red onion, in wedges","2 bell peppers, in squares"];
+const steps=["Whisk the oil, soy sauce, lemon juice and garlic in a large bowl. Add the beef, turn to coat, and chill for at least 2 hours.","Heat the grill to medium-high. Thread the beef, onion and peppers onto skewers.","Grill for 8 to 10 minutes, turning a few times, until browned outside and done to your liking.","Rest for 5 minutes before serving."];
+const e=s=>s.replace(/&/g,"&amp;"),el=document.getElementById("in");
+let q="",on=new Set(),y=0;
+const hit=r=>[...on].every(t=>r.g.includes(t))&&(r.t+" "+r.g.join(" ")+(r.l?"":" "+ing.join(" "))).toLowerCase().includes(q.toLowerCase());
+function tagsHTML(){const c={};R.forEach(r=>r.g.forEach(t=>c[t]=(c[t]||0)+1));
+ return Object.keys(c).sort((a,b)=>(a=="untagged")-(b=="untagged")||a.localeCompare(b)).map(t=>`<button class="tag" data-t="${t}" aria-pressed="${on.has(t)}">${t} <span>${c[t]}</span></button>`).join("")}
+function results(){const l=R.filter(hit);document.querySelector(".results").innerHTML=`<p class="count" role="status">${l.length} ${l.length==1?"recipe":"recipes"}</p><ul class="list">${l.map(r=>`<li><a href="#${r.i}"><span class="name">${e(r.t)}</span><span class="meta">${r.g.join(", ")}${r.l?" (link only)":""}</span></a></li>`).join("")}</ul>${l.length?"":"<p>No recipes match. Remove a tag or try a different word.</p>"}`}
+function home(){el.className="in";el.innerHTML=`<div class="home"><h1>Recipes</h1><div class="search"><input type="search" aria-label="Search recipes" placeholder="Search by name or ingredient"></div><div class="tags" role="group" aria-label="Filter by tag">${tagsHTML()}</div><section class="results"></section></div>`;
+ const s=el.querySelector("input");s.value=q;s.oninput=()=>{q=s.value;results()};
+ el.querySelectorAll(".tag").forEach(b=>b.onclick=()=>{const t=b.dataset.t;on.has(t)?on.delete(t):on.add(t);b.setAttribute("aria-pressed",on.has(t));results()});results();scrollTo(0,y)}
+function page(r){el.className="in wide";el.innerHTML=`<a class="back" href="#">All recipes</a><h1>${e(r.t)}</h1><p class="facts">${r.m?`Takes ${r.m}. `:""}From <a href="https://${r.s}">${r.s}</a></p><div class="tags recipe-tags">${r.g.map(t=>`<button class="tag" data-t="${t}">${t}</button>`).join("")}</div>`+
+ (r.l?`<div class="linkonly"><p>This recipe hasn't been copied in yet.</p><a class="open" href="https://${r.s}">Open the original</a></div>`:`<div class="body"><section class="ing"><h2>Ingredients</h2><ul>${ing.map(x=>`<li>${x}</li>`).join("")}</ul></section><section><h2>Steps</h2><ol>${steps.map(x=>`<li>${x}</li>`).join("")}</ol></section></div>`);
+ el.querySelectorAll(".tag").forEach(b=>b.onclick=()=>{on=new Set([b.dataset.t]);q="";y=0;location.hash=""});scrollTo(0,0)}
+function go(){const r=R.find(r=>"#"+r.i==location.hash);r?page(r):home()}
+addEventListener("click",ev=>{if(ev.target.closest(".list a"))y=scrollY},true);
+addEventListener("hashchange",go);go();
+</script></body></html>

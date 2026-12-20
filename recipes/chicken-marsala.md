@@ -1,0 +1,29 @@
+---
+title: Chicken Marsala
+tags: [meat]
+source: https://www.epicurious.com/recipes/food/views/chicken-marsala-232152
+---
+## Ingredients
+- 1 3/4 cups reduced-sodium chicken broth (14 fl oz)
+- 2 tablespoons finely chopped shallot
+- 5 tablespoons unsalted butter
+- 10 oz mushrooms, trimmed and thinly sliced
+- 1 1/2 teaspoons finely chopped fresh sage
+- 1/4 teaspoon salt
+- 1/8 teaspoon black pepper
+- 1 cup all-purpose flour
+- 4 skinless boneless chicken breast halves (2 lb total)
+- 2 tablespoons extra-virgin olive oil
+- 1/2 cup plus 2 tablespoons dry Marsala wine
+- 2/3 cup heavy cream
+- 1 teaspoon fresh lemon juice
+
+## Steps
+1. Put oven rack in middle position and preheat oven to 200°F.
+2. Bring broth to a boil in a 2-quart saucepan over high heat, then boil, uncovered, until reduced to about 3/4 cup, about 20 minutes.
+3. Cook shallot in 3 tablespoons butter in an 8- to 10-inch heavy skillet over moderate heat, stirring, until shallot begins to turn golden, about 1 minute. Add mushrooms, 1 teaspoon sage, salt, and pepper and cook, stirring occasionally, until liquid mushrooms give off is evaporated and mushrooms begin to brown, 6 to 8 minutes. Remove from heat.
+4. Put flour in a wide shallow bowl. Gently pound chicken to 1/4 inch thick between 2 sheets of plastic wrap using the flat side of a meat pounder or a rolling pin.
+5. Pat chicken dry and season with salt and pepper, then dredge in flour, 1 piece at a time, shaking off excess. Transfer to sheets of wax paper, arranging chicken in 1 layer.
+6. Heat 1 tablespoon each of oil and butter in a 10-inch heavy skillet over moderately high heat until foam subsides, then sauté half of chicken, turning over once, until golden and just cooked through, about 4 minutes total. Transfer cooked chicken to a large heatproof platter, arranging in 1 layer, then put platter in oven to keep warm. Wipe out skillet with paper towels and cook remaining chicken in same manner, then transfer to oven, arranging in 1 layer.
+7. Add 1/2 cup wine to skillet and boil over high heat, stirring and scraping up brown bits, about 30 seconds. Add reduced broth, cream, and mushrooms, then simmer, stirring occasionally, until sauce is slightly thickened, 6 to 8 minutes. Add lemon juice and remaining 2 tablespoons wine and 1/2 teaspoon sage.
+8. Serve chicken with sauce.
