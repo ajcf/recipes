@@ -1,6 +1,6 @@
 ---
 title: Pasta e Fagioli Soup (Olive Garden Copycat Recipe)
-tags: [soups, italian, beef, pasta, meat]
+tags: [to try, soups, italian, beef, pasta, meat]
 source: https://www.cookingclassy.com/olive-garden-pasta-e-fagioli-soup-copycat-recipe/
 time: 50 min
 ---

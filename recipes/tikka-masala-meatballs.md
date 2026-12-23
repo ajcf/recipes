@@ -1,6 +1,6 @@
 ---
 title: Tikka Masala Meatballs
-tags: [whole30, indian]
+tags: [to try, whole30, indian]
 source: http://www.thedefineddish.com/easy-tikka-masala-meatballs/
 time: 35 min
 ---
