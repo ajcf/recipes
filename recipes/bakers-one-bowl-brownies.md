@@ -1,5 +1,5 @@
 ---
-title: BAKER'S ONE BOWL Brownies
+title: Baker's Brownies
 tags: [dessert]
 source: https://www.kraftheinz.com/bakers/recipes/506344-bakers-one-bowl-brownies
 time: 50 min

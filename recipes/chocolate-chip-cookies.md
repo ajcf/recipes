@@ -1,5 +1,5 @@
 ---
-title: The Best Chocolate Chip Cookie Recipe Ever
+title: Chocolate Chip Cookies
 tags: [cookies, dessert]
 source: https://joyfoodsunshine.com/the-most-amazing-chocolate-chip-cookies/
 time: 30 min
@@ -13,7 +13,7 @@ time: 30 min
 - 3 cups all-purpose flour
 - 1 teaspoon baking soda
 - ½ teaspoon baking powder
-- 1 teaspoon fine sea salt\*
+- 1 teaspoon fine sea salt
 - 2 cups semisweet chocolate chips (12 oz)
 
 ## Steps

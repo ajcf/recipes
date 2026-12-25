@@ -1,17 +1,17 @@
 ---
-title: Easy Sticky Crispy Mongolian Beef
+title: Mongolian Beef
 tags: [asian, beef, fried, meat]
 source: https://www.sweetteaandthyme.com/mongolian-beef/
 time: 25 min
 ---
 ## Ingredients
-- 1 pound flank steak ( sliced thinly and cut into bite sized pieces)
+- 1 pound flank steak (sliced thinly and cut into bite sized pieces)
 - ¼ cup cornstarch
 - 1 tsp kosher salt
 - ½ tsp black pepper
-- ½ cup soy sauce (low sodium )
+- ½ cup soy sauce (low sodium)
 - ¼ cup chicken broth (low sodium)
-- 2 tsp ginger (freshly grated )
+- 2 tsp ginger (freshly grated)
 - 4 garlic cloves (minced)
 - ¼ cup dark brown sugar
 - ½ cup vegetable oil

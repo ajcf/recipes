@@ -1,7 +1,7 @@
 ---
 title: Braised Lamb Shanks with Rosemary
 tags: [meat, lamb]
-source: https://www.epicurious.com/recipes/food/views/braised-lamb-shanks-with-rosemary-3123/amp
+source: https://www.epicurious.com/recipes/food/views/braised-lamb-shanks-with-rosemary-3123
 ---
 ## Ingredients
 - 6 lamb shanks (about 5 pounds total)

@@ -1,6 +1,6 @@
 ---
 title: Simple Tortillas
-tags: [to try, mexican, bread]
+tags: [mexican, bread]
 source: https://www.kingarthurflour.com/recipes/simple-tortillas-recipe
 time: 35 min
 ---
@@ -20,7 +20,9 @@ time: 35 min
 6. While the dough rests, preheat an ungreased cast iron griddle or skillet over medium high heat, about 400°F.
 7. Working with one piece of dough at a time, roll into a round about 8" in diameter. Keep the remaining dough covered while you work. Fry the tortilla in the ungreased pan for about 30 seconds on each side. Wrap the tortilla in a clean cloth when it comes off the griddle, to keep it pliable. Repeat with the remaining dough balls.
 8. If there are leftovers, allow them to cool completely, then wrap tightly in plastic and store in the refrigerator. Reheat in an ungreased skillet, or for a few seconds in the microwave.
-9. Although traditionally made with lard, these tortillas are equally delicious using butter, shortening, or vegetable oil as the fat. If you choose to use oil, add it with the water in step 3.
-10. The resting period improves the texture of the dough by giving the flour time to absorb the water. You may extend the resting, or skip it altogether if you don't have the time; the recipe is pretty forgiving. The tortillas will roll out more easily if you include the rest, though.
-11. Join King Arthur baker Martin Philip and his family as they bake Simple Tortillas together, start to finish. Watch now on Facebook .
-12. Looking for a gluten-free version of this recipe? Find it here: Gluten-Free Simple Tortillas.
+
+## Notes
+
+Although traditionally made with lard, these tortillas are equally delicious using butter, shortening, or vegetable oil as the fat. If you choose to use oil, add it with the water in step 3.
+
+The resting period improves the texture of the dough by giving the flour time to absorb the water. You may extend the resting, or skip it altogether if you don't have the time; the recipe is pretty forgiving. The tortillas will roll out more easily if you include the rest, though.
