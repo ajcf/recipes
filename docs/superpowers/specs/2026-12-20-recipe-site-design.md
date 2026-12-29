@@ -67,7 +67,8 @@ See `mockup.html`.
 - On phones the tags are behind a Tags button; chosen tags stay visible.
 - Recipes tagged `to try` are hidden until that tag is chosen or typed in the
   search box. Other tags' numbers leave them out.
-- Choosing several tags shows recipes that have all of them.
+- Choosing several tags shows recipes that have all of them. Each tag's number
+  follows the chosen tags and the search: it is how many recipes choosing it would show.
 - Recipe: title, time, source, tags, photo if there is one, ingredients, steps,
   notes. Photos never appear on the main page, and a recipe without one has no
   empty placeholder.

@@ -39,12 +39,20 @@ function update() {
   const words = query.replace(/\bto try\b/g, " ").split(/\s+/).filter(Boolean);
   const wantToTry = typed || chosen.has("to try");
   let shown = 0;
+  const counts = new Map(); // for each tag, how many recipes choosing it would show
   for (const { el, tags, text } of items) {
-    const match = tags.includes("to try") === wantToTry && [...chosen].every(t => tags.includes(t)) && words.every(w => text.includes(w));
+    const fits = [...chosen].every(t => tags.includes(t)) && words.every(w => text.includes(w));
+    const toTry = tags.includes("to try");
+    const match = fits && toTry === wantToTry;
     el.hidden = !match;
     if (match) shown++;
+    if (match) for (const t of tags) counts.set(t, (counts.get(t) ?? 0) + 1);
+    else if (fits && toTry) counts.set("to try", (counts.get("to try") ?? 0) + 1);
   }
-  for (const b of tagButtons) b.setAttribute("aria-pressed", chosen.has(b.dataset.tag));
+  for (const b of tagButtons) {
+    b.setAttribute("aria-pressed", chosen.has(b.dataset.tag));
+    b.querySelector("span").textContent = counts.get(b.dataset.tag) ?? 0;
+  }
   document.getElementById("count").textContent = `${shown} ${shown === 1 ? "recipe" : "recipes"}`;
   document.getElementById("none").hidden = shown > 0 || items.length === 0;
   const next = new URLSearchParams([...chosen].map(t => ["tag", t]));
